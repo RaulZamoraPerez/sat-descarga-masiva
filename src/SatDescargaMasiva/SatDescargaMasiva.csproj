@@ -6,8 +6,8 @@
     <Nullable>enable</Nullable>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <PackageId>SatCatch</PackageId>
-    <Version>1.0.3</Version>
-    <Authors>Digysoft</Authors>
+    <Version>1.0.4</Version>
+    <Authors>Raul Zamora Pérez</Authors>
     <Description>Librería liviana, flexible y moderna para realizar descargas masivas de CFDI y Retenciones desde el servicio web del SAT México.</Description>
     <PackageTags>sat;mexico;cfdi;descarga;masiva;factura;xml;retenciones;satcatch</PackageTags>
     <RepositoryType>git</RepositoryType>
