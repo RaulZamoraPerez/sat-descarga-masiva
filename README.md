@@ -1,5 +1,5 @@
 <div align="center">
-<img src="icon.png" alt="SatCatch Logo" width="128" height="128" />
+<img src="https://raw.githubusercontent.com/RaulZamoraPerez/sat-descarga-masiva/main/icon.png" alt="SatCatch Logo" width="128" height="128" />
 
 # SatCatch
 
